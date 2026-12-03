@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1074,
+  "structure": "umbrella",
+  "slug": "westernsydneykitchenrenovation-109",
+  "project": "kitchen-renovation-western-sydney-cost-guide-b715d0e524fdf2f449",
+  "parent_t1_ref": "westernsydneykitchenrenovation-154",
+  "node_role": "feeder",
+  "money_target": "westernsydneykitchenrenovation.com.au",
+  "primary_kw": "kitchen renovation western sydney cost guide",
+  "intended_url": "https://aumedia.neocities.org/kitchen-renovation-western-sydney-cost-guide-b715d0e524fdf2f449/",
+  "tier": "T2",
+  "writeback_nonce": "6d577a83cff4dd26",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/kitchen-renovation-western-sydney-warranty-963099dc2c30a1aba130/",
+      "anchor": "Kitchen Renovation Western Sydney Warranty: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
